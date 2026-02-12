@@ -1,0 +1,274 @@
+.top-left h2 {
+    color: white;
+    background-color: blue;
+    height: 8vh;
+    display: fixed;
+}
+
+.top-right h4 {
+    display: inline;
+    margin-left: 200px;
+    display: fixed;
+}
+
+.top-right samp:hover {
+    color: orange;
+}
+
+.container img {
+    width: 100%;
+    position: relative;
+    text-align: center;
+}
+
+.centered-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    font-weight: bold;
+    padding-left: 100px;
+    padding-top: 400px;
+    
+    color:black;
+}
+.centered-text p{
+    animation-name: ex;
+    animation-duration: 2s;
+    animation-iteration-count: 5s;
+}
+@keyframes ex{
+    0%{
+        transform: scale(.5,3);
+    }
+}
+
+.p:hover {
+    color: white;
+    background-color: grey;
+    border-radius: 10px;
+}
+
+h3 {
+    color: blue;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+h2 {
+    color: blue;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.first-profile img {
+    width: 450px;
+}
+
+.second-profile img {
+    width: 450px;
+}
+
+.third-profile img {
+    width: 450px;
+}
+
+.main {
+    display: flex;
+    flex-direction: row;
+}
+
+.first:hover {
+    transform: translateY(-10px);
+}
+
+.second:hover {
+    transform: translateY(-10px);
+}
+
+.third:hover {
+    transform: translateY(-10px);
+}
+
+.first {
+    display: flex;
+    flex-direction: column;
+}
+
+.second {
+    display: flex;
+    flex-direction: column;
+    padding-left: 50px;
+}
+
+.third {
+    display: flex;
+    flex-direction: column;
+    padding-left: 50px;
+}
+
+.first-profile button {
+    border-radius: 0.4rem;
+}
+
+.second-profile button {
+    border-radius: 0.4rem;
+}
+
+.third-profile button {
+    border-radius: 0.4rem;
+}
+
+.travel-packages {
+    display: flex;
+    flex-direction: column;
+}
+
+.number-one {
+    display: flex;
+    flex-direction: column;
+}
+
+.number-second {
+    display: flex;
+    flex-direction: column;
+    padding-left: 25px;
+    gap: 300px;
+}
+
+.number-third {
+    display: flex;
+    flex-direction: column;
+    padding-left: 25px;
+    gap: 300px;
+}
+
+.number-one h2 {
+    color: black;
+    font-weight: bold;
+}
+
+.number-one h1 {
+    color: blue;
+    font-weight: bold;
+}
+
+.number-one h3 {
+    color: grey;
+}
+
+.number-one button {
+    background-color: skyblue;
+    border-radius: 0.4rem;
+}
+
+.number-one {
+    margin: 25px;
+    width: 300px;
+    height: 50vh;
+    background-color: white;
+    border: 2px solid;
+    border-color: orange;
+    border-radius: 0.4rem;
+}
+
+.number-one:hover {
+    color: grey;
+    background-color: aqua;
+}
+
+.number-one button:hover {
+    background-color: orange;
+}
+
+.number-second h2 {
+    color: black;
+    font-weight: bold;
+}
+
+.number-second h1 {
+    color: blue;
+    font-weight: bold;
+}
+
+.number-second h3 {
+    color: grey;
+}
+
+.number-second button {
+    background-color: aqua;
+    border-radius: 0.4rem;
+}
+
+.number-second {
+    margin: 25px;
+    width: 300px;
+    height: 50vh;
+    background-color: white;
+    border: 2px solid;
+    border-color: orange;
+    border-radius: 0.4rem;
+}
+
+.number-second:hover {
+    color: grey;
+    background-color: aqua;
+}
+
+.number-second button:hover {
+    background-color: orange;
+}
+
+.number-third h2 {
+    color: black;
+    font-weight: bold;
+}
+
+.number-third h1 {
+    color: blue;
+    font-weight: bold;
+}
+
+.number-third h3 {
+    color: grey;
+}
+
+.number-third button {
+    background-color: green;
+    border-radius: 0.4rem;
+}
+
+.number-third {
+    margin: 25px;
+    width: 300px;
+    height: 50vh;
+    background-color: white;
+    border: 2px solid;
+    border-color: orange;
+    border-radius: 0.4rem;
+}
+
+.number-third:hover {
+    color: grey;
+    background-color: aqua;
+}
+
+.number-third button:hover {
+    background-color: orange;
+}
+
+.last {
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.last h3 {
+    color: white;
+}
+
+.last samp:hover {
+    color: orange;
+}
